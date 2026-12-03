@@ -5861,6 +5861,31 @@
 "Comment": "",
 "SortOrder": 1
 },
+"held_fairy_feather": {
+"$type": "RogueEssence.Data.ItemEntrySummary, RogueEssence",
+"Icon": -1,
+"UsageType": 0,
+"States": [
+{
+"assembly": "PMDC, Version=0.8.12.0, Culture=neutral, PublicKeyToken=null",
+"type": "PMDC.Dungeon.EquipState"
+},
+{
+"assembly": "PMDC, Version=0.8.12.0, Culture=neutral, PublicKeyToken=null",
+"type": "PMDC.Dungeon.HeldState"
+}
+],
+"MaxStack": 0,
+"CannotDrop": false,
+"BagEffect": false,
+"Name": {
+"DefaultText": "Fairy Feather",
+"LocalTexts": {}
+},
+"Released": true,
+"Comment": "",
+"SortOrder": 1
+},
 "held_ferocious_band": {
 "$type": "RogueEssence.Data.ItemEntrySummary, RogueEssence",
 "Icon": -1,
@@ -6801,6 +6826,22 @@
 "Released": false,
 "Comment": "",
 "SortOrder": 15
+},
+"medicine_healing_powder": {
+"$type": "RogueEssence.Data.ItemEntrySummary, RogueEssence",
+"Icon": 5,
+"UsageType": 1,
+"States": [],
+"MaxStack": 0,
+"CannotDrop": false,
+"BagEffect": false,
+"Name": {
+"DefaultText": "Healing Powder",
+"LocalTexts": {}
+},
+"Released": true,
+"Comment": "",
+"SortOrder": 10
 },
 "mission_lost_band": {
 "$type": "RogueEssence.Data.ItemEntrySummary, RogueEssence",

@@ -1,0 +1,12 @@
+v0.0.3
+- Reduced the GAME:WaitFrame times for the Absol follow scene to hopefully make it less awkward and sluggish
+- Replaced some rocks in the village with their shadow versions to make the visuals a bit less weird
+- Graveler now evolves into Golem by using an Earth Stone (Alolan form still uses a Link Cable)
+- Added the Fairy Feather, a held item that boosts Fairy moves (Somehow not included in base PMDO)
+- Added Healing Powder, a weaker (but more common & cheaper) version of the Healing Orb
+- Increased Healing Orb's price to 400 from 300
+- Added Predator ability
+- Updated to game version 0.8.13
+- Removed sprites and portraits for Bramblin, Dwebble and Rellor due to the previously mentioned game update
+- Removed updated sprites for Dewott due to the previously mentioned game update
+- Marked Sandhill Cave as released

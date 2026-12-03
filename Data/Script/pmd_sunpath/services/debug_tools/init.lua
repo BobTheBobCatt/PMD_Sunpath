@@ -58,8 +58,12 @@ end
 function DebugTools:OnNewGame()
   assert(self, 'DebugTools:OnNewGame() : self is null!')
   
+  for ii = 1, _DATA.Start.Chars.Count, 1 do
+    _DATA.Save:RogueUnlockMonster(_DATA.Start.Chars[ii-1].ID.Species)
+  end
+  
   if _DATA.Save.ActiveTeam.Players.Count > 0 then
-     local talk_evt = RogueEssence.Dungeon.BattleScriptEvent("HeroInteract")
+    local talk_evt = RogueEssence.Dungeon.BattleScriptEvent("HeroInteract")
     _DATA.Save.ActiveTeam.Players[0].ActionEvents:Add(talk_evt)
 	_DATA.Save:RegisterMonster(_DATA.Save.ActiveTeam.Players[0].BaseForm.Species)
 	

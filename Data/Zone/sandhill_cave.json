@@ -1,12 +1,12 @@
 ﻿{
-"Version": "0.8.12.0",
+"Version": "0.8.13.0",
 "Object": {
 "$type": "RogueEssence.Data.ZoneData, RogueEssence",
 "Name": {
 "DefaultText": "Sandhill Cave",
 "LocalTexts": {}
 },
-"Released": false,
+"Released": true,
 "Comment": "Second dungeon.",
 "NoEXP": false,
 "ExpPercent": 75,
@@ -19,6 +19,7 @@
 "BagRestrict": -1,
 "KeepTreasure": false,
 "BagSize": -1,
+"CustomRestrictions": [],
 "Persistent": false,
 "Rescues": 0,
 "Rogue": 0,
@@ -41,6 +42,8 @@
 "TimeLimit": 2000,
 "TileSight": 0,
 "CharSight": 1,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": false
 }
 },
@@ -662,6 +665,8 @@
 "TimeLimit": 2000,
 "TileSight": 0,
 "CharSight": 1,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": false
 }
 },
@@ -1283,6 +1288,8 @@
 "TimeLimit": 2000,
 "TileSight": 0,
 "CharSight": 1,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": false
 }
 },
@@ -1891,6 +1898,8 @@
 "TimeLimit": 2000,
 "TileSight": 0,
 "CharSight": 1,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": false
 }
 },
@@ -2499,6 +2508,8 @@
 "TimeLimit": 2000,
 "TileSight": 0,
 "CharSight": 1,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": false
 }
 },
@@ -3107,6 +3118,8 @@
 "TimeLimit": 2000,
 "TileSight": 0,
 "CharSight": 1,
+"TileSightRadius": -1,
+"CharSightRadius": -1,
 "ClampCamera": false
 }
 },

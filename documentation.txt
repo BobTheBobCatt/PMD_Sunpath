@@ -7,10 +7,12 @@ New abilities:
 - Disenchant (Originally from Pokemon: Uranium) - The Pokémon receives full immunity to all Fairy-type moves.
 - Flame Absorb - Being hit by a Fire-type move restores HP.
 - Frost Absorb - Being hit by an Ice-type move restores HP.
+- Finisher (Originally from Pokemon: Umbra) - Deals 50% more physical damage to any target that has 1/2 or less health remaining.
 - Frozen Body - Moves that make contact with the Pokemon may leave the target frostbitten.
 - Fujiwhara Effect - Being hit by a wind-based move raises Sp. Attack by 1 stage.
 - Infuriate (Originally from Pokemon: Uranium) - The Pokémon is angered when it takes damage from a physical move, increasing its Attack stat.
 - Poison Absorb - Being hit by a Poison-type move restores HP.
+- Predator (Originally from Pokemon: Umbra) - Restores 1/4 of total HP after defeating an enemy.
 - Purging Veil - Lowers the Sp. Attack stat of nearby Pokémon by 33%.
 - Sound Boost (Originally from Pokemon Uranium) - Sound-based move damage is boosted by 25%.
 - Surge - Boosts Electric-type moves when HP is low.
@@ -129,6 +131,7 @@ New Items:
 - Creepy Scarf - A held item that has a 20% chance to terrify the attacker upon the Pokemon being damaged.
 - Dizzy Scarf (Based on PSMD's Dizzying Payback Emera) - A held item that has a 20% chance to Confuse the attacker upon the Pokemon being damaged.
 - Dizzying Specs (Based on PSMD's Dizzying Stare Emera) - A held item that allows the Pokemon to Confuse the attacker upon damaging them. (25% chance)
+- Fairy Feather - A held item that boosts the power of Fairy moves by 25%.
 - Ferocious Band (Based on PSMD's Excessive Force Emera) - A held item that allows the Pokemon to damage surrounding enemies after defeating an enemy.
 - Flame Scarf - A held item that has a 20% chance to burn the attacker upon the Pokemon being damaged.
 - Focus Band (Originally from mainline Pokemon) - A held item that has a 25% chance to allow the Pokemon to endure an attack that would otherwise cause them to faint.
@@ -159,6 +162,8 @@ New Items:
 - Vision Specs - A held item that changes the Pokemon's map vision to Clear if the dungeon's visibility is set to Dark or Murky.
 - Spurn Scarf - A held item that causes the holder to be warped upon being attacked.
 - Weather Band (Originally from mainline PMD) - A held item that prevents the Pokemon from taking damage from Explosions and Weather.
+[Medicine]
+- Healing Powder - Restores 1/2 of total HP of all Team Members within 5 tiles from the User.
 [Orbs]
 - All-Guard Orb - Drastically boosts the Defense and Sp. Defense stats of all Team Members within 5 tiles from the User.
 - All-Mach Orb (Originally from mainline PMD) - Drastically boosts the Movement Speed of all Team Members within 5 tiles from the User.

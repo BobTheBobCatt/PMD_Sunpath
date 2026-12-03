@@ -82,6 +82,15 @@
 "Comment": "",
 "SortOrder": 10014
 },
+"finisher": {
+"Name": {
+"DefaultText": "Finisher",
+"LocalTexts": {}
+},
+"Released": false,
+"Comment": "",
+"SortOrder": 10016
+},
 "flame_absorb": {
 "Name": {
 "DefaultText": "Flame Absorb",
@@ -135,6 +144,15 @@
 "Released": true,
 "Comment": "",
 "SortOrder": 10007
+},
+"predator": {
+"Name": {
+"DefaultText": "Predator",
+"LocalTexts": {}
+},
+"Released": true,
+"Comment": "",
+"SortOrder": 10017
 },
 "purging_veil": {
 "Name": {

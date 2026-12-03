@@ -105,6 +105,8 @@ function qahil_village.StoryScriptingTest()
   --story scripting
 	if SV.ChapterProgression.Chapter == 1 then 
 		qahil_village_ch_1.Story_Cutscene6()
+	elseif SV.ChapterProgression.Chapter == 2 then 
+		GAME:FadeIn(20)
 	else
 		GAME:FadeIn(20)
 	end
@@ -726,7 +728,7 @@ function qahil_village.GolettDialogue_Action()
 	UI:SetSpeaker(villager5)
 	UI:SetSpeakerEmotion('Normal')
 	UI:WaitShowDialogue("Don't think I've seen you before. Which leads me to believe you're an outsider.")
-	UI:WaitShowDialogue("Speaking of which, someone oughta do something about that cave near here.")
+	UI:WaitShowDialogue("Speaking of which, someone oughta do something about that cave near here, to the north-east.")
 	UI:WaitShowDialogue("If it is actually a mystery dungeon, it won't be long until a wild Pokemon finds their way here.")
 	GROUND:CharAnimateTurnTo(villager5, Direction.Up, 4)
 	GAME:WaitFrames(20)

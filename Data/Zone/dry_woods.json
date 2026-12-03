@@ -5338,6 +5338,20 @@
 "Min": 0,
 "Max": 7
 }
+},
+{
+"Spawn": {
+"ID": "medicine_healing_powder",
+"Cursed": false,
+"HiddenValue": "",
+"Amount": 0,
+"Price": 0
+},
+"Rate": 5,
+"Range": {
+"Min": 0,
+"Max": 7
+}
 }
 ],
 "SpawnRates": {
